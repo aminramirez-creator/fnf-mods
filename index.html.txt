@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FNF Mods Gallery</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+}
+header {
+background-color: #ff4d4d;
+padding: 20px;
+text-align: center;
+color: white;
+}
+header h1 {
+margin: 0;
+font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+/* Container for mods */
+.container {
+max-width: 1200px;
+margin: 20px auto;
+padding: 10px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+/* Individual mod card style */
+.mod-card {
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+margin: 10px;
+width: 200px;
+overflow: hidden;
+transition: transform 0.2s;
+}
+.mod-card:hover {
+transform: scale(1.05);
+}
+/* Thumbnail image */
+.mod-card img {
+width: 100%;
+height: 120px;
+object-fit: cover;
+}
+/* Mod title */
+.mod-title {
+padding: 10px;
+font-size: 1.1em;
+font-weight: bold;
+text-align: center;
+}
+/* Download/view link */
+.mod-link {
+display: block;
+margin: 10px;
+background-color: #ff4d4d;
+color: white;
+text-align: center;
+padding: 8px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+}
+.mod-link:hover {
+background-color: #e64444;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>FNF Mods Gallery (Inspired by KBH Games)</h1>
+</header>
+
+<div class="container" id="mods-container">
+
+<!-- Skid and Pump -->
+<div class="mod-card">
+<a href="https://gamebanana.com/mods/34567" target="_blank">
+<img src="https://cdn.discordapp.com/attachments/895101815816898432/902030058509631017/Skid_and_Pump.png" alt="Skid and Pump" />
+</a>
+<div class="mod-title">Skid and Pump</div>
+<a class="mod-link" href="https://gamebanana.com/mods/34567" target="_blank">Download</a>
+</div>
+
+<!-- Whitty -->
+<div class="mod-card">
+<a href="https://gamebanana.com/mods/34568" target="_blank">
+<img src="https://cdn.discordapp.com/attachments/895101815816898432/902030058909841172/Whitty.png" alt="Whitty" />
+</a>
+<div class="mod-title">Whitty</div>
+<a class="mod-link" href="https://gamebanana.com/mods/34568" target="_blank">Download</a>
+</div>
+
+<!-- Pico -->
+<div class="mod-card">
+<a href="https://gamebanana.com/mods/34569" target="_blank">
+<img src="https://cdn.discordapp.com/attachments/895101815816898432/902030059123456789/Pico.png" alt="Pico" />
+</a>
+<div class="mod-title">Pico</div>
+<a class="mod-link" href="https://gamebanana.com/mods/34569" target="_blank">Download</a>
+</div>
+
+<!-- Tankman -->
+<div class="mod-card">
+<a href="https://gamebanana.com/mods/34570" target="_blank">
+<img src="https://cdn.discordapp.com/attachments/895101815816898432/902030059456789123/Tankman.png" alt="Tankman" />
+</a>
+<div class="mod-title">Tankman</div>
+<a class="mod-link" href="https://gamebanana.com/mods/34570" target="_blank">Download</a>
+</div>
+
+<!-- Tricky -->
+<div class="mod-card">
+<a href="https://gamebanana.com/mods/34571" target="_blank">
+<img src="https://cdn.discordapp.com/attachments/895101815816898432/902030059789012345/Tricky.png" alt="Tricky" />
+</a>
+<div class="mod-title">Tricky</div>
+<a class="mod-link" href="https://gamebanana.com/mods/34571" target="_blank">Download</a>
+</div>
+
+</div>
+
+</body>
+</html>
